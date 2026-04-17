@@ -1,0 +1,43 @@
+
+
+@import "tailwindcss";
+
+
+@font-face {
+    font-family: Satoshi;
+    src: url("../app/features/fonts/Satoshi-Bold.woff");
+}
+
+@layer utilities {
+    .scrollbar::-webkit-scrollbar {
+        width: 18px;  /* Adjust width */
+    }
+
+    .scrollbar::-webkit-scrollbar-thumb {
+        background: gray;
+        border-radius: 50px; /* More rounded shape */
+        border: 4px solid transparent;  
+        background-clip: padding-box;  
+        height: 30px;
+        
+    }
+
+    /* .scrollbar:hover::-webkit-scrollbar {
+        width: 16px;
+    } */
+}
+
+@theme {
+    --color-primary: #30A0E0;
+    --color-secondary: #006BBB;
+    --color-secondary-200: #005A9A;
+    --color-secondary-light: #ffe3b3; 
+     --font-satoshi: Satoshi, "serif";
+
+}
+
+body{
+    background-color: #FFE3B3;
+    
+}
+
